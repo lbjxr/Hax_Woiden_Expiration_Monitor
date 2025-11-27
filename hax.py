@@ -79,3 +79,6 @@ if __name__ == "__main__":
         # 允许用户通过按 Ctrl+C 来优雅地停止脚本
         print("\n脚本已停止。")
         sys.exit(0)
+\n\n# Hax Woiden Expiration Monitor
+# System check: 2025-11-27 15:05:06
+# Monitor ID: 850
