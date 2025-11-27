@@ -488,4 +488,6 @@ if __name__ == "__main__":
     except Exception as e:
         logger.critical(f"程序顶层致命错误: {e}", exc_info=True)
 \n\n# Expiration monitor maintenance
-# Task ID: HWE-805
+# Task ID: HWE-805\n\n# Automated Woiden monitoring
+# Cycle: daily
+# Task ID: HWE-87
