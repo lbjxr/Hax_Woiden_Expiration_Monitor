@@ -1,3 +1,35 @@
+
+<div align="right">
+  <details>
+    <summary >🌐 Language</summary>
+    <div>
+      <div align="center">
+        <a href="https://openaitx.github.io/view.html?user=lbjxr&project=Hax_Woiden_Expiration_Monitor&lang=en">English</a>
+        | <a href="https://openaitx.github.io/view.html?user=lbjxr&project=Hax_Woiden_Expiration_Monitor&lang=zh-CN">简体中文</a>
+        | <a href="https://openaitx.github.io/view.html?user=lbjxr&project=Hax_Woiden_Expiration_Monitor&lang=zh-TW">繁體中文</a>
+        | <a href="https://openaitx.github.io/view.html?user=lbjxr&project=Hax_Woiden_Expiration_Monitor&lang=ja">日本語</a>
+        | <a href="https://openaitx.github.io/view.html?user=lbjxr&project=Hax_Woiden_Expiration_Monitor&lang=ko">한국어</a>
+        | <a href="https://openaitx.github.io/view.html?user=lbjxr&project=Hax_Woiden_Expiration_Monitor&lang=hi">हिन्दी</a>
+        | <a href="https://openaitx.github.io/view.html?user=lbjxr&project=Hax_Woiden_Expiration_Monitor&lang=th">ไทย</a>
+        | <a href="https://openaitx.github.io/view.html?user=lbjxr&project=Hax_Woiden_Expiration_Monitor&lang=fr">Français</a>
+        | <a href="https://openaitx.github.io/view.html?user=lbjxr&project=Hax_Woiden_Expiration_Monitor&lang=de">Deutsch</a>
+        | <a href="https://openaitx.github.io/view.html?user=lbjxr&project=Hax_Woiden_Expiration_Monitor&lang=es">Español</a>
+        | <a href="https://openaitx.github.io/view.html?user=lbjxr&project=Hax_Woiden_Expiration_Monitor&lang=it">Italiano</a>
+        | <a href="https://openaitx.github.io/view.html?user=lbjxr&project=Hax_Woiden_Expiration_Monitor&lang=ru">Русский</a>
+        | <a href="https://openaitx.github.io/view.html?user=lbjxr&project=Hax_Woiden_Expiration_Monitor&lang=pt">Português</a>
+        | <a href="https://openaitx.github.io/view.html?user=lbjxr&project=Hax_Woiden_Expiration_Monitor&lang=nl">Nederlands</a>
+        | <a href="https://openaitx.github.io/view.html?user=lbjxr&project=Hax_Woiden_Expiration_Monitor&lang=pl">Polski</a>
+        | <a href="https://openaitx.github.io/view.html?user=lbjxr&project=Hax_Woiden_Expiration_Monitor&lang=ar">العربية</a>
+        | <a href="https://openaitx.github.io/view.html?user=lbjxr&project=Hax_Woiden_Expiration_Monitor&lang=fa">فارسی</a>
+        | <a href="https://openaitx.github.io/view.html?user=lbjxr&project=Hax_Woiden_Expiration_Monitor&lang=tr">Türkçe</a>
+        | <a href="https://openaitx.github.io/view.html?user=lbjxr&project=Hax_Woiden_Expiration_Monitor&lang=vi">Tiếng Việt</a>
+        | <a href="https://openaitx.github.io/view.html?user=lbjxr&project=Hax_Woiden_Expiration_Monitor&lang=id">Bahasa Indonesia</a>
+        | <a href="https://openaitx.github.io/view.html?user=lbjxr&project=Hax_Woiden_Expiration_Monitor&lang=as">অসমীয়া</
+      </div>
+    </div>
+  </details>
+</div>
+
 # Telegram Bot + HAX 数据监控脚本
 
 这是一个用于 Telegram Bot 管理和 HAX.CO.ID 数据中心监控的组合型项目，支持 **Docker 部署** 和 **服务器后台运行** 两种模式。
